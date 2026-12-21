@@ -1,0 +1,588 @@
+
+ERA5 solar reconstruction audit: 202501
+======================================================================
+Cell array: (744, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9997033179e-09
+Mean absolute CF error:    1.7901414683e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999999696e-09
+Mean absolute CF error:    1.8820862273e-09
+
+Worst ten canonical profile differences:
+   profile  max_abs_error  mean_abs_error
+ AFR_top62   5.000000e-09    1.783367e-09
+  ME_top75   4.999847e-09    1.226874e-09
+ EUR_top40   4.999703e-09    2.195328e-09
+ AFR_top65   4.999695e-09    1.840768e-09
+AFR_top100   4.999542e-09    1.820348e-09
+  AP_top40   4.999428e-09    2.456258e-09
+ CSA_top60   4.999359e-09    1.928859e-09
+  NA_top74   4.999276e-09    1.750118e-09
+ CSA_top68   4.999246e-09    1.975944e-09
+ NA_top100   4.999170e-09    1.762374e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 3.3177703862e-07
+CSA_top100                3.8039688111e-07
+EUR_top100                3.1581581117e-07
+AFR_top100                5.6921066283e-07
+ME_top100                 4.6359237671e-07
+EUA_top100                1.6548110959e-07
+AP_top100                 6.5037597652e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 744
+CF values compared: 140616
+Maximum canonical error: 4.999999969612645e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202502
+======================================================================
+Cell array: (672, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9999446495e-09
+Mean absolute CF error:    1.8636768655e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9997710971e-09
+Mean absolute CF error:    1.9665897019e-09
+
+Worst ten canonical profile differences:
+   profile  max_abs_error  mean_abs_error
+ AFR_top50   4.999945e-09    1.805323e-09
+ AFR_top70   4.999926e-09    1.782796e-09
+ NA_top100   4.999778e-09    1.969079e-09
+  ME_top68   4.999771e-09    1.415035e-09
+  ME_top75   4.999733e-09    1.454416e-09
+  NA_top15   4.999711e-09    1.737193e-09
+  AP_top72   4.999561e-09    2.529033e-09
+ EUA_top75   4.999542e-09    2.128649e-09
+EUR_top100   4.999503e-09    2.027963e-09
+ EUA_top65   4.999317e-09    2.018966e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 6.8942398068e-07
+CSA_top100                3.3714691161e-07
+EUR_top100                5.0530487061e-07
+AFR_top100                8.5348098755e-07
+ME_top100                 5.9344604497e-07
+EUA_top100                2.7264678953e-07
+AP_top100                 7.7865448000e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 672
+CF values compared: 127008
+Maximum canonical error: 4.9999446494620495e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202503
+======================================================================
+Cell array: (744, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9999320506e-09
+Mean absolute CF error:    1.9108263730e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9997710971e-09
+Mean absolute CF error:    2.0098203766e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+EUR_top20   4.999932e-09    2.261617e-09
+ NA_top30   4.999806e-09    1.932266e-09
+ NA_top66   4.999771e-09    1.966044e-09
+CSA_top75   4.999699e-09    1.838749e-09
+ ME_top30   4.999695e-09    1.433432e-09
+ NA_top05   4.999695e-09    1.378903e-09
+ME_top100   4.999695e-09    1.486992e-09
+EUR_top10   4.999695e-09    2.245003e-09
+ ME_top64   4.999542e-09    1.421940e-09
+ NA_top67   4.999318e-09    1.988947e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 6.6091323847e-07
+CSA_top100                4.9667053226e-07
+EUR_top100                5.4307754516e-07
+AFR_top100                6.4658660892e-07
+ME_top100                 4.7871124265e-07
+EUA_top100                4.7096160893e-07
+AP_top100                 9.1144500736e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 744
+CF values compared: 140616
+Maximum canonical error: 4.9999320506349115e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202504
+======================================================================
+Cell array: (720, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9998915056e-09
+Mean absolute CF error:    1.9762526932e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999738857e-09
+Mean absolute CF error:    2.0721832566e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+ AP_top62   4.999974e-09    2.477164e-09
+ AP_top40   4.999892e-09    2.515950e-09
+ AP_top72   4.999875e-09    2.589636e-09
+ NA_top73   4.999695e-09    2.191463e-09
+AFR_top80   4.999695e-09    1.924839e-09
+EUR_top50   4.999671e-09    2.153785e-09
+EUR_top63   4.999659e-09    2.182133e-09
+ AP_top71   4.999579e-09    2.482470e-09
+EUA_top62   4.999559e-09    2.437898e-09
+ ME_top64   4.999542e-09    1.515399e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 5.8769424438e-07
+CSA_top100                3.3514190678e-07
+EUR_top100                9.6428787233e-07
+AFR_top100                8.2897216802e-07
+ME_top100                 4.9607147212e-07
+EUA_top100                4.6985839841e-07
+AP_top100                 6.9360321042e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 720
+CF values compared: 136080
+Maximum canonical error: 4.999973885714149e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202505
+======================================================================
+Cell array: (744, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9999523168e-09
+Mean absolute CF error:    2.0278494332e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999999696e-09
+Mean absolute CF error:    2.1255226536e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+EUR_top65   5.000000e-09    2.235624e-09
+ NA_top60   4.999952e-09    2.230602e-09
+AFR_top30   4.999924e-09    1.797195e-09
+ NA_top69   4.999924e-09    2.488647e-09
+ AP_top73   4.999900e-09    2.466993e-09
+EUR_top63   4.999847e-09    2.285268e-09
+AFR_top63   4.999847e-09    1.915871e-09
+EUR_top64   4.999695e-09    2.320131e-09
+ NA_top90   4.999695e-09    2.436576e-09
+EUR_top10   4.999677e-09    2.186096e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 5.5955673217e-07
+CSA_top100                3.5163101197e-07
+EUR_top100                6.2789276123e-07
+AFR_top100                6.0172729488e-07
+ME_top100                 4.6684249877e-07
+EUA_top100                4.2456024174e-07
+AP_top100                 4.9857604978e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 744
+CF values compared: 140616
+Maximum canonical error: 4.999999969612645e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202506
+======================================================================
+Cell array: (720, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9999999696e-09
+Mean absolute CF error:    2.0428253601e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999972433e-09
+Mean absolute CF error:    2.1427736069e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+EUR_top10   5.000000e-09    2.271276e-09
+ NA_top68   4.999997e-09    2.408784e-09
+EUR_top64   4.999924e-09    2.277458e-09
+EUA_top60   4.999905e-09    2.537093e-09
+EUR_top74   4.999881e-09    2.215102e-09
+EUR_top30   4.999756e-09    2.302275e-09
+ ME_top70   4.999728e-09    1.698712e-09
+AFR_top40   4.999695e-09    1.910853e-09
+ AP_top68   4.999666e-09    2.528038e-09
+AP_top100   4.999542e-09    2.531428e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 4.5371688839e-07
+CSA_top100                4.1620605473e-07
+EUR_top100                5.5401962284e-07
+AFR_top100                6.8747238158e-07
+ME_top100                 4.5430557249e-07
+EUA_top100                3.2063011168e-07
+AP_top100                 6.1557479858e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 720
+CF values compared: 136080
+Maximum canonical error: 4.999999969612645e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202507
+======================================================================
+Cell array: (744, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9999999696e-09
+Mean absolute CF error:    2.0239774595e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999236973e-09
+Mean absolute CF error:    2.1304981501e-09
+
+Worst ten canonical profile differences:
+   profile  max_abs_error  mean_abs_error
+EUR_top100   5.000000e-09    2.465987e-09
+ EUR_top62   4.999924e-09    2.163857e-09
+  AP_top05   4.999915e-09    1.758564e-09
+ CSA_top05   4.999847e-09    1.320317e-09
+  AP_top30   4.999695e-09    2.347369e-09
+ EUA_top20   4.999695e-09    2.377436e-09
+ EUR_top20   4.999695e-09    2.251488e-09
+ AFR_top74   4.999695e-09    1.915545e-09
+ CSA_top65   4.999604e-09    1.648675e-09
+ EUR_top70   4.999588e-09    2.138661e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 4.5076583866e-07
+CSA_top100                4.1002746587e-07
+EUR_top100                7.3845321658e-07
+AFR_top100                6.3190612798e-07
+ME_top100                 5.0512115479e-07
+EUA_top100                3.7101860045e-07
+AP_top100                 4.5651657099e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 744
+CF values compared: 140616
+Maximum canonical error: 4.999999969612645e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202508
+======================================================================
+Cell array: (744, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9999725818e-09
+Mean absolute CF error:    2.0014648014e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9998092611e-09
+Mean absolute CF error:    2.0810674386e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+EUR_top30   4.999973e-09    2.214833e-09
+ AP_top05   4.999876e-09    1.584218e-09
+ ME_top15   4.999847e-09    1.555166e-09
+EUR_top62   4.999809e-09    2.115267e-09
+EUA_top62   4.999794e-09    2.496845e-09
+ AP_top10   4.999733e-09    1.730040e-09
+EUR_top65   4.999695e-09    2.178025e-09
+AFR_top72   4.999695e-09    1.884877e-09
+ NA_top70   4.999695e-09    2.305035e-09
+EUA_top25   4.999578e-09    2.271625e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 5.1035202031e-07
+CSA_top100                5.4934890747e-07
+EUR_top100                6.4577987668e-07
+AFR_top100                8.7542327876e-07
+ME_top100                 4.6852371216e-07
+EUA_top100                3.8880317688e-07
+AP_top100                 6.3238800052e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 744
+CF values compared: 140616
+Maximum canonical error: 4.9999725817984064e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202509
+======================================================================
+Cell array: (720, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9998788157e-09
+Mean absolute CF error:    1.9196106138e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999777652e-09
+Mean absolute CF error:    2.0347643866e-09
+
+Worst ten canonical profile differences:
+   profile  max_abs_error  mean_abs_error
+  NA_top63   4.999978e-09    2.052568e-09
+  NA_top72   4.999958e-09    1.923247e-09
+  NA_top40   4.999879e-09    1.910244e-09
+ CSA_top05   4.999847e-09    1.388652e-09
+ CSA_top74   4.999809e-09    1.798673e-09
+ EUA_top73   4.999799e-09    2.432054e-09
+ AFR_top50   4.999695e-09    1.932923e-09
+ CSA_top72   4.999695e-09    1.678855e-09
+  AP_top68   4.999631e-09    2.450571e-09
+AFR_top100   4.999619e-09    1.916338e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 4.7048751828e-07
+CSA_top100                4.3991714482e-07
+EUR_top100                4.7297363281e-07
+AFR_top100                6.6983779912e-07
+ME_top100                 5.0308807376e-07
+EUA_top100                4.0062156675e-07
+AP_top100                 6.5067459110e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 720
+CF values compared: 136080
+Maximum canonical error: 4.999977765152153e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202510
+======================================================================
+Cell array: (744, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9999690048e-09
+Mean absolute CF error:    1.8469363744e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9998474250e-09
+Mean absolute CF error:    1.9315701974e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+ ME_top05   4.999969e-09    1.384169e-09
+EUA_top90   4.999895e-09    2.188857e-09
+EUA_top62   4.999847e-09    2.101887e-09
+ ME_top74   4.999847e-09    1.325230e-09
+EUR_top75   4.999712e-09    2.107562e-09
+EUR_top25   4.999692e-09    2.134979e-09
+CSA_top20   4.999542e-09    1.716901e-09
+ AP_top90   4.999390e-09    2.525106e-09
+ ME_top72   4.999390e-09    1.422579e-09
+EUR_top61   4.999390e-09    2.120991e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 4.3111434933e-07
+CSA_top100                4.7197082520e-07
+EUR_top100                3.8624038695e-07
+AFR_top100                6.1656936645e-07
+ME_top100                 4.4836456303e-07
+EUA_top100                3.0680213930e-07
+AP_top100                 6.4596237181e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 744
+CF values compared: 140616
+Maximum canonical error: 4.999969004798599e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202511
+======================================================================
+Cell array: (720, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9998676779e-09
+Mean absolute CF error:    1.8139187595e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999999696e-09
+Mean absolute CF error:    1.9017362546e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+ ME_top64   5.000000e-09    1.363783e-09
+EUR_top70   4.999868e-09    2.222245e-09
+AFR_top62   4.999847e-09    1.789943e-09
+ ME_top70   4.999771e-09    1.360291e-09
+ NA_top70   4.999680e-09    1.815155e-09
+ AP_top75   4.999542e-09    2.536091e-09
+EUR_top90   4.999504e-09    2.225800e-09
+ ME_top66   4.999504e-09    1.355053e-09
+CSA_top30   4.999390e-09    1.848929e-09
+EUR_top72   4.999305e-09    2.189640e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 3.2641632075e-07
+CSA_top100                4.2286560054e-07
+EUR_top100                3.5126914977e-07
+AFR_top100                9.8563568118e-07
+ME_top100                 4.2616317752e-07
+EUA_top100                1.4090225220e-07
+AP_top100                 7.4895828250e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 720
+CF values compared: 136080
+Maximum canonical error: 4.999999969612645e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.
+
+ERA5 solar reconstruction audit: 202512
+======================================================================
+Cell array: (744, 249258) uint16
+
+Weights: processed_solar_weo_siting
+Profiles: 91
+Maximum weight closure error: 9.532e-09
+Maximum absolute CF error: 4.9998664861e-09
+Mean absolute CF error:    1.7876607764e-09
+
+Weights: processed_fine_solar_weo
+Profiles: 98
+Maximum weight closure error: 6.436e-09
+Maximum absolute CF error: 4.9999332452e-09
+Mean absolute CF error:    1.8667091976e-09
+
+Worst ten canonical profile differences:
+  profile  max_abs_error  mean_abs_error
+AFR_top63   4.999933e-09    1.788184e-09
+ AP_top70   4.999866e-09    2.533354e-09
+ AP_top64   4.999847e-09    2.560188e-09
+ AP_top80   4.999828e-09    2.515452e-09
+AFR_top73   4.999754e-09    1.749723e-09
+CSA_top70   4.999695e-09    1.901984e-09
+CSA_top05   4.999695e-09    1.601817e-09
+CSA_top75   4.999695e-09    1.835996e-09
+ NA_top05   4.999695e-09    1.275982e-09
+CSA_top10   4.999577e-09    1.722321e-09
+
+Direct reducer top100 comparison:
+Available reducer columns: ['timestamp', 'North America', 'Central and South America', 'Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia Pacific']
+NA_top100                 2.6153396604e-07
+CSA_top100                3.7784255980e-07
+EUR_top100                3.1638053893e-07
+AFR_top100                5.7526931763e-07
+ME_top100                 3.9411285402e-07
+EUA_top100                1.2158050536e-07
+AP_top100                 4.4420181278e-07
+
+======================================================================
+Profiles reconstructed: 189
+Hourly observations: 744
+CF values compared: 140616
+Maximum canonical error: 4.999933245208865e-09
+Canonical tolerance: 1e-06
+Direct reducer regions compared: 7
+CANONICAL RECONSTRUCTION: PASS
+No files written or modified.

@@ -1,0 +1,105 @@
+
+========================================================================
+ANNUAL ONSHORE WIND AUDIT
+========================================================================
+Annual reference rows: 249258
+Unique grid cells: 249258
+202501: hours=744, active cells=921,600, reference cells with full coverage=249,258/249,258
+202502: hours=672, active cells=921,600, reference cells with full coverage=249,258/249,258
+202503: hours=744, active cells=921,600, reference cells with full coverage=249,258/249,258
+202504: hours=720, active cells=921,600, reference cells with full coverage=249,258/249,258
+202505: hours=744, active cells=921,600, reference cells with full coverage=249,258/249,258
+202506: hours=720, active cells=921,600, reference cells with full coverage=249,258/249,258
+202507: hours=744, active cells=921,600, reference cells with full coverage=249,258/249,258
+202508: hours=744, active cells=921,600, reference cells with full coverage=249,258/249,258
+202509: hours=720, active cells=921,600, reference cells with full coverage=249,258/249,258
+202510: hours=744, active cells=921,600, reference cells with full coverage=249,258/249,258
+202511: hours=720, active cells=921,600, reference cells with full coverage=249,258/249,258
+202512: hours=744, active cells=921,600, reference cells with full coverage=249,258/249,258
+
+Valid annual hours
+  Values compared:       249,258
+  Maximum absolute error: 0.000000000000e+00
+  Mean absolute error:    0.000000000000e+00
+  Tolerance:              0.000000000000e+00
+  Values outside tolerance: 0
+  Result: PASS
+
+Annual mean capacity factor
+  Values compared:       249,258
+  Maximum absolute error: 3.448789598348e-08
+  Mean absolute error:    4.060464031416e-09
+  Tolerance:              1.000000000000e-07
+  Values outside tolerance: 0
+  Result: PASS
+
+Annual minimum capacity factor
+  Values compared:       249,258
+  Maximum absolute error: 0.000000000000e+00
+  Mean absolute error:    0.000000000000e+00
+  Tolerance:              1.000000000000e-07
+  Values outside tolerance: 0
+  Result: PASS
+
+Annual maximum capacity factor
+  Values compared:       249,258
+  Maximum absolute error: 4.999923697291e-09
+  Mean absolute error:    6.818201132709e-10
+  Tolerance:              1.000000000000e-07
+  Values outside tolerance: 0
+  Result: PASS
+
+Reference rows with full annual coverage: 249,258 / 249,258
+
+ONSHORE ANNUAL RECONSTRUCTION: PASS
+
+========================================================================
+ANNUAL OFFSHORE WIND AUDIT
+========================================================================
+Annual reference rows: 81553
+Unique grid cells: 81553
+202501: hours=744, active cells=81,553, reference cells with full coverage=81,553/81,553
+202502: hours=672, active cells=81,553, reference cells with full coverage=81,553/81,553
+202503: hours=744, active cells=81,553, reference cells with full coverage=81,553/81,553
+202504: hours=720, active cells=81,553, reference cells with full coverage=81,553/81,553
+202505: hours=744, active cells=81,553, reference cells with full coverage=81,553/81,553
+202506: hours=720, active cells=81,553, reference cells with full coverage=81,553/81,553
+202507: hours=744, active cells=81,553, reference cells with full coverage=81,553/81,553
+202508: hours=744, active cells=81,553, reference cells with full coverage=81,553/81,553
+202509: hours=720, active cells=81,553, reference cells with full coverage=81,553/81,553
+202510: hours=744, active cells=81,553, reference cells with full coverage=81,553/81,553
+202511: hours=720, active cells=81,553, reference cells with full coverage=81,553/81,553
+202512: hours=744, active cells=81,553, reference cells with full coverage=81,553/81,553
+
+Valid annual hours
+  Values compared:       81,553
+  Maximum absolute error: 0.000000000000e+00
+  Mean absolute error:    0.000000000000e+00
+  Tolerance:              0.000000000000e+00
+  Values outside tolerance: 0
+  Result: PASS
+
+Annual mean capacity factor
+  Values compared:       81,553
+  Maximum absolute error: 4.999817559970e-09
+  Mean absolute error:    2.507104437515e-09
+  Tolerance:              1.000000000000e-07
+  Values outside tolerance: 0
+  Result: PASS
+
+Annual mean wind speed at 100 m
+  Values compared:       81,553
+  Maximum absolute error: 4.999939129391e-09
+  Mean absolute error:    2.499166005838e-09
+  Tolerance:              1.000000000000e-07
+  Values outside tolerance: 0
+  Result: PASS
+
+Reference rows with full annual coverage: 81,553 / 81,553
+
+OFFSHORE ANNUAL RECONSTRUCTION: PASS
+
+========================================================================
+OVERALL WIND CHECKPOINT AUDIT: PASS
+No files written or modified.
+Raw NetCDF files not accessed.

@@ -1,0 +1,162 @@
+
+============================================================================
+ORIGINAL ONSHORE ENVELOPES
+============================================================================
+Annual resource cells: 249,258
+Fractional lookup rows: 250,485
+Selected lookup rows: 1,574,510
+
+Onshore threshold comparison
+Reconstructed rows: 91
+Historical rows:    91
+Missing keys: 0
+Extra keys:   0
+  siting_label                                 mismatches=0 PASS
+  regional_weighted_land_fraction              max_error=0.000000e+00 outside=0 PASS
+  selected_weighted_area                       max_error=4.729372e-11 outside=0 PASS
+  total_weighted_area                          max_error=4.729372e-11 outside=0 PASS
+  resource_mean_cell_cf                        max_error=4.990633e-11 outside=0 PASS
+  minimum_included_cell_cf                     max_error=0.000000e+00 outside=0 PASS
+  selected_lookup_rows                         max_error=0.000000e+00 outside=0 PASS
+TABLE COMPARISON: PASS
+
+Selected-area closure:
+  Maximum absolute error: 2.044544089586e-09
+  Maximum relative error: 8.497242383856e-14
+AREA CLOSURE: PASS
+
+============================================================================
+FINE ONSHORE ENVELOPES
+============================================================================
+Annual resource cells: 249,258
+Fractional lookup rows: 250,485
+Selected lookup rows: 2,453,148
+
+Onshore threshold comparison
+Reconstructed rows: 98
+Historical rows:    98
+Missing keys: 0
+Extra keys:   0
+  siting_label                                 mismatches=0 PASS
+  regional_weighted_land_fraction              max_error=0.000000e+00 outside=0 PASS
+  selected_weighted_area                       max_error=5.093170e-11 outside=0 PASS
+  total_weighted_area                          max_error=4.729372e-11 outside=0 PASS
+  resource_mean_cell_cf                        max_error=4.998266e-11 outside=0 PASS
+  minimum_included_cell_cf                     max_error=0.000000e+00 outside=0 PASS
+  selected_lookup_rows                         max_error=0.000000e+00 outside=0 PASS
+TABLE COMPARISON: PASS
+
+Selected-area closure:
+  Maximum absolute error: 1.626176526770e-09
+  Maximum relative error: 8.412713599212e-14
+AREA CLOSURE: PASS
+
+============================================================================
+RECONSTRUCTING FULL-PRECISION OFFSHORE RESOURCE
+============================================================================
+Accumulated offshore checkpoint: 202501
+Accumulated offshore checkpoint: 202502
+Accumulated offshore checkpoint: 202503
+Accumulated offshore checkpoint: 202504
+Accumulated offshore checkpoint: 202505
+Accumulated offshore checkpoint: 202506
+Accumulated offshore checkpoint: 202507
+Accumulated offshore checkpoint: 202508
+Accumulated offshore checkpoint: 202509
+Accumulated offshore checkpoint: 202510
+Accumulated offshore checkpoint: 202511
+Accumulated offshore checkpoint: 202512
+Full-precision resource rows: 81,553
+mean_cell_cf: maximum CSV difference=4.999817559970e-09
+mean_wind_speed_100m_mps: maximum CSV difference=4.999939129391e-09
+
+============================================================================
+ORIGINAL OFFSHORE ENVELOPES: FULL PRECISION
+============================================================================
+Minimum mean wind speed: 7.0 m/s
+Historical profile classes: ['offshore']
+Foundation-specific profiles: False
+
+Offshore threshold comparison
+Reconstructed rows: 91
+Historical rows:    91
+Missing keys: 0
+Extra keys:   0
+  siting_label                                 mismatches=0 PASS
+  regional_weighted_eligible_fraction          max_error=0.000000e+00 outside=0 PASS
+  selected_weighted_area                       max_error=4.274625e-11 outside=0 PASS
+  total_weighted_area                          max_error=9.094947e-13 outside=0 PASS
+  resource_mean_cell_cf                        max_error=4.993278e-11 outside=0 PASS
+  minimum_included_cell_cf                     max_error=4.990908e-11 outside=0 PASS
+  minimum_included_mean_wind_speed_100m_mps    max_error=4.998846e-11 outside=0 PASS
+  selected_lookup_rows                         max_error=0.000000e+00 outside=0 PASS
+  global_min_mean_wind_speed_100m_mps          max_error=0.000000e+00 outside=0 PASS
+TABLE COMPARISON: PASS
+
+Offshore selected-cell comparison
+Reconstructed rows: 329,162
+Historical rows:    329,162
+Missing keys: 0
+Extra keys:   0
+  mean_cell_cf                                 max_error=4.999818e-09 outside=0 PASS
+  mean_wind_speed_100m_mps                     max_error=4.999939e-09 outside=0 PASS
+  selection_fraction                           max_error=4.897160e-09 outside=0 PASS
+  effective_weight                             max_error=4.999987e-09 outside=0 PASS
+TABLE COMPARISON: PASS
+
+Selected-area closure:
+  Maximum absolute error: 1.655280357227e-10
+  Maximum relative error: 3.454813183905e-14
+AREA CLOSURE: PASS
+
+============================================================================
+FINE OFFSHORE ENVELOPES: HISTORICAL CSV PRECISION
+============================================================================
+Minimum mean wind speed: 7.0 m/s
+Historical profile classes: ['offshore']
+Foundation-specific profiles: False
+
+Offshore threshold comparison
+Reconstructed rows: 98
+Historical rows:    98
+Missing keys: 0
+Extra keys:   0
+  siting_label                                 mismatches=0 PASS
+  regional_weighted_eligible_fraction          max_error=0.000000e+00 outside=0 PASS
+  selected_weighted_area                       max_error=4.820322e-11 outside=0 PASS
+  total_weighted_area                          max_error=9.094947e-13 outside=0 PASS
+  resource_mean_cell_cf                        max_error=4.994127e-11 outside=0 PASS
+  minimum_included_cell_cf                     max_error=0.000000e+00 outside=0 PASS
+  minimum_included_mean_wind_speed_100m_mps    max_error=0.000000e+00 outside=0 PASS
+  selected_lookup_rows                         max_error=0.000000e+00 outside=0 PASS
+  global_min_mean_wind_speed_100m_mps          max_error=0.000000e+00 outside=0 PASS
+TABLE COMPARISON: PASS
+
+Offshore selected-cell comparison
+Reconstructed rows: 522,357
+Historical rows:    522,357
+Missing keys: 0
+Extra keys:   0
+  mean_cell_cf                                 max_error=0.000000e+00 outside=0 PASS
+  mean_wind_speed_100m_mps                     max_error=0.000000e+00 outside=0 PASS
+  selection_fraction                           max_error=4.982405e-09 outside=0 PASS
+  effective_weight                             max_error=4.962808e-09 outside=0 PASS
+TABLE COMPARISON: PASS
+
+Selected-area closure:
+  Maximum absolute error: 7.912603905424e-11
+  Maximum relative error: 1.761575073991e-14
+AREA CLOSURE: PASS
+
+============================================================================
+FINAL WIND ENVELOPE SELECTION AUDIT
+============================================================================
+Original onshore          PASS
+Fine onshore              PASS
+Original offshore         PASS
+Fine offshore             PASS
+
+OVERALL RESULT: PASS
+No scientific datasets written or modified.
+No raw NetCDF files accessed.
+No hourly profiles regenerated.

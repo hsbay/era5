@@ -1,0 +1,2 @@
+year_month,hours,first_timestamp,last_timestamp,grid_lat,grid_lon,land_cells,quantization,land_cell_index,hourly_output,cell_output
+202512,744,2025-12-01 00:00:00+00:00,2025-12-31 23:00:00+00:00,721,1440,249258,uint16 CF = round(cf*65535),/Users/shannon/workbench/era5/processed_solar_weo/solar-land-cell-index.csv.gz,/Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-hourly-202512.csv,/Users/shannon/workbench/era5/processed_solar_weo/monthly/solar-land-cf-u16-202512.npy

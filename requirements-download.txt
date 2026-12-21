@@ -1,0 +1,2 @@
+# Optional S3 acquisition dependency; reference regression version.
+awscli==1.46.3

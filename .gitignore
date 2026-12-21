@@ -1,0 +1,33 @@
+# Operating system artifacts
+.DS_Store
+._*
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw weather and bathymetry inputs
+/raw/
+/raw_solar/
+/raw_wind/
+*.nc
+*.nc4
+
+# Regenerable processing outputs
+/processed/
+/processed_*/
+
+# Intermediate numerical arrays
+*.npy
+*.npz
+
+# Incomplete downloads and checkpoints
+*.part
+*.tmp
+
+# Local credentials
+.env
+.env.*

@@ -1,0 +1,687 @@
+
+============================================================================
+ONSHORE-ORIGINAL
+============================================================================
+Production script: reduce_era5_wind_weo_siting_envelopes_2025.py
+Latitude chunk: 80
+Loading fractional WEO lookup...
+Loading annual native-cell wind CF field...
+Deriving resource-ranked siting envelopes...
+
+Siting envelope summary:
+               weo_region siting_label  resource_mean_cell_cf  minimum_included_cell_cf
+            North America        top05               0.431448                  0.388405
+            North America        top10               0.395359                  0.333591
+            North America        top15               0.367983                  0.295527
+            North America        top20               0.346539                  0.270059
+            North America        top25               0.328637                  0.243760
+            North America        top30               0.312233                  0.216780
+            North America        top40               0.282548                  0.173251
+            North America        top50               0.257958                  0.147141
+            North America        top60               0.237131                  0.117052
+            North America        top70               0.217682                  0.085213
+            North America        top80               0.199167                  0.053645
+            North America        top90               0.181118                  0.021874
+            North America       top100               0.164028                  0.000082
+Central and South America        top05               0.367974                  0.253929
+Central and South America        top10               0.285564                  0.175564
+Central and South America        top15               0.243745                  0.145974
+Central and South America        top20               0.215030                  0.112617
+Central and South America        top25               0.191820                  0.086917
+Central and South America        top30               0.172621                  0.067419
+Central and South America        top40               0.143171                  0.044121
+Central and South America        top50               0.121815                  0.029870
+Central and South America        top60               0.105641                  0.020186
+Central and South America        top70               0.092834                  0.012273
+Central and South America        top80               0.082427                  0.007110
+Central and South America        top90               0.073843                  0.003275
+Central and South America       top100               0.066578                  0.000000
+                   Europe        top05               0.331286                  0.266306
+                   Europe        top10               0.286439                  0.221282
+                   Europe        top15               0.260932                  0.199944
+                   Europe        top20               0.243998                  0.187582
+                   Europe        top25               0.231635                  0.177344
+                   Europe        top30               0.221867                  0.168722
+                   Europe        top40               0.206435                  0.151128
+                   Europe        top50               0.193271                  0.127331
+                   Europe        top60               0.179561                  0.095551
+                   Europe        top70               0.165545                  0.066485
+                   Europe        top80               0.151087                  0.035120
+                   Europe        top90               0.137136                  0.017294
+                   Europe       top100               0.124319                  0.000146
+                   Africa        top05               0.355797                  0.292259
+                   Africa        top10               0.312121                  0.250306
+                   Africa        top15               0.287294                  0.226338
+                   Africa        top20               0.269837                  0.208521
+                   Africa        top25               0.255759                  0.190173
+                   Africa        top30               0.243348                  0.172578
+                   Africa        top40               0.220672                  0.130848
+                   Africa        top50               0.198887                  0.093493
+                   Africa        top60               0.178900                  0.066307
+                   Africa        top70               0.161184                  0.043554
+                   Africa        top80               0.145259                  0.024789
+                   Africa        top90               0.131059                  0.011972
+                   Africa       top100               0.118697                  0.000007
+              Middle East        top05               0.275170                  0.232334
+              Middle East        top10               0.247301                  0.207448
+              Middle East        top15               0.231015                  0.190394
+              Middle East        top20               0.219254                  0.177639
+              Middle East        top25               0.209823                  0.167292
+              Middle East        top30               0.202166                  0.160324
+              Middle East        top40               0.189920                  0.146635
+              Middle East        top50               0.179998                  0.133771
+              Middle East        top60               0.170453                  0.107751
+              Middle East        top70               0.158658                  0.070253
+              Middle East        top80               0.145898                  0.043986
+              Middle East        top90               0.133148                  0.019229
+              Middle East       top100               0.120898                  0.000173
+                  Eurasia        top05               0.384211                  0.327365
+                  Eurasia        top10               0.337980                  0.267725
+                  Eurasia        top15               0.309797                  0.241167
+                  Eurasia        top20               0.289983                  0.220850
+                  Eurasia        top25               0.274600                  0.204683
+                  Eurasia        top30               0.261619                  0.189237
+                  Eurasia        top40               0.240015                  0.162085
+                  Eurasia        top50               0.222486                  0.143737
+                  Eurasia        top60               0.207885                  0.123578
+                  Eurasia        top70               0.193332                  0.090031
+                  Eurasia        top80               0.178920                  0.064493
+                  Eurasia        top90               0.164627                  0.033996
+                  Eurasia       top100               0.149772                  0.000005
+             Asia Pacific        top05               0.321569                  0.281800
+             Asia Pacific        top10               0.290363                  0.240450
+             Asia Pacific        top15               0.269235                  0.215409
+             Asia Pacific        top20               0.253249                  0.196233
+             Asia Pacific        top25               0.240101                  0.178709
+             Asia Pacific        top30               0.228135                  0.157079
+             Asia Pacific        top40               0.204507                  0.113339
+             Asia Pacific        top50               0.182996                  0.081727
+             Asia Pacific        top60               0.163879                  0.055565
+             Asia Pacific        top70               0.146851                  0.034094
+             Asia Pacific        top80               0.131471                  0.014020
+             Asia Pacific        top90               0.117731                  0.003277
+             Asia Pacific       top100               0.106064                  0.000000
+
+Building fixed siting-weight arrays...
+91 profiles (7 regions x 13 siting envelopes)
+
+========================================================================
+PROCESSING 202501
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no selected WEO siting land, skipped
+ latitude rows 720:721 -- no selected WEO siting land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-onshore-original/monthly/weo-wind-siting-hourly-202501.csv
+
+HOURLY PROFILE COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-onshore-original/monthly/weo-wind-siting-hourly-202501.csv
+Reference: /Users/shannon/workbench/era5_Internal/processed_wind_weo_siting/monthly/weo-wind-siting-hourly-202501.csv
+Hours compared: 744
+Profiles compared: 91
+CF values compared: 67,704
+Exact numerical equality: True
+Byte-identical CSV: True
+Changed values: 0
+Maximum absolute error: 0.000000000000e+00
+Mean absolute error:    0.000000000000e+00
+RMSE:                   0.000000000000e+00
+Acceptance tolerance:   0.000000000000e+00
+Values outside tolerance: 0
+
+Worst five profiles:
+  Asia Pacific__top100                     max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top90                      max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top80                      max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top70                      max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top60                      max=0.000000000000e+00 mean=0.000000000000e+00
+
+COMPARISON: PASS
+
+============================================================================
+ONSHORE-HISTORICAL-FINE
+============================================================================
+Production script: reduce_era5_wind_weo_siting_envelopes_2025_fine60_75_chunk20_rawwindfix.py
+Latitude chunk: 20
+Hourly ERA5 latitude chunk: 20 rows
+Loading fractional WEO lookup...
+Loading annual native-cell wind CF field...
+Deriving resource-ranked siting envelopes...
+
+Siting envelope summary:
+               weo_region siting_label  resource_mean_cell_cf  minimum_included_cell_cf
+            North America        top05               0.431448                  0.388405
+            North America        top10               0.395359                  0.333591
+            North America        top15               0.367983                  0.295527
+            North America        top20               0.346539                  0.270059
+            North America        top25               0.328637                  0.243760
+            North America        top30               0.312233                  0.216780
+            North America        top40               0.282548                  0.173251
+            North America        top50               0.257958                  0.147141
+            North America        top60               0.237131                  0.117052
+            North America        top61               0.235135                  0.113713
+            North America        top62               0.233150                  0.110461
+            North America        top63               0.231177                  0.107208
+            North America        top64               0.229215                  0.104048
+            North America        top65               0.227265                  0.100953
+            North America        top66               0.225328                  0.097915
+            North America        top67               0.223401                  0.094767
+            North America        top68               0.221486                  0.091477
+            North America        top69               0.219579                  0.088340
+            North America        top70               0.217682                  0.085213
+            North America        top71               0.215796                  0.082302
+            North America        top72               0.213919                  0.079060
+            North America        top73               0.212050                  0.075894
+            North America        top74               0.210189                  0.072832
+            North America        top75               0.208336                  0.069626
+            North America        top80               0.199167                  0.053645
+            North America        top90               0.181118                  0.021874
+            North America       top100               0.164028                  0.000082
+Central and South America        top05               0.367974                  0.253929
+Central and South America        top10               0.285564                  0.175564
+Central and South America        top15               0.243745                  0.145974
+Central and South America        top20               0.215030                  0.112617
+Central and South America        top25               0.191820                  0.086917
+Central and South America        top30               0.172621                  0.067419
+Central and South America        top40               0.143171                  0.044121
+Central and South America        top50               0.121815                  0.029870
+Central and South America        top60               0.105641                  0.020186
+Central and South America        top61               0.104233                  0.019250
+Central and South America        top62               0.102854                  0.018324
+Central and South America        top63               0.101505                  0.017454
+Central and South America        top64               0.100186                  0.016571
+Central and South America        top65               0.098894                  0.015882
+Central and South America        top66               0.097631                  0.015187
+Central and South America        top67               0.096394                  0.014348
+Central and South America        top68               0.095183                  0.013714
+Central and South America        top69               0.093997                  0.012971
+Central and South America        top70               0.092834                  0.012273
+Central and South America        top71               0.091695                  0.011658
+Central and South America        top72               0.090579                  0.011084
+Central and South America        top73               0.089487                  0.010609
+Central and South America        top74               0.088418                  0.010144
+Central and South America        top75               0.087370                  0.009558
+Central and South America        top80               0.082427                  0.007110
+Central and South America        top90               0.073843                  0.003275
+Central and South America       top100               0.066578                  0.000000
+                   Europe        top05               0.331286                  0.266306
+                   Europe        top10               0.286439                  0.221282
+                   Europe        top15               0.260932                  0.199944
+                   Europe        top20               0.243998                  0.187582
+                   Europe        top25               0.231635                  0.177344
+                   Europe        top30               0.221867                  0.168722
+                   Europe        top40               0.206435                  0.151128
+                   Europe        top50               0.193271                  0.127331
+                   Europe        top60               0.179561                  0.095551
+                   Europe        top61               0.178161                  0.092820
+                   Europe        top62               0.176765                  0.090231
+                   Europe        top63               0.175369                  0.087444
+                   Europe        top64               0.173971                  0.084525
+                   Europe        top65               0.172574                  0.081693
+                   Europe        top66               0.171175                  0.078888
+                   Europe        top67               0.169774                  0.075705
+                   Europe        top68               0.168367                  0.072622
+                   Europe        top69               0.166958                  0.069752
+                   Europe        top70               0.165545                  0.066485
+                   Europe        top71               0.164126                  0.063081
+                   Europe        top72               0.162696                  0.059289
+                   Europe        top73               0.161255                  0.055813
+                   Europe        top74               0.159808                  0.052415
+                   Europe        top75               0.158357                  0.049271
+                   Europe        top80               0.151087                  0.035120
+                   Europe        top90               0.137136                  0.017294
+                   Europe       top100               0.124319                  0.000146
+                   Africa        top05               0.355797                  0.292259
+                   Africa        top10               0.312121                  0.250306
+                   Africa        top15               0.287294                  0.226338
+                   Africa        top20               0.269837                  0.208521
+                   Africa        top25               0.255759                  0.190173
+                   Africa        top30               0.243348                  0.172578
+                   Africa        top40               0.220672                  0.130848
+                   Africa        top50               0.198887                  0.093493
+                   Africa        top60               0.178900                  0.066307
+                   Africa        top61               0.177037                  0.064130
+                   Africa        top62               0.175197                  0.061895
+                   Africa        top63               0.173383                  0.059876
+                   Africa        top64               0.171589                  0.057341
+                   Africa        top65               0.169812                  0.054837
+                   Africa        top66               0.168052                  0.052475
+                   Africa        top67               0.166308                  0.049924
+                   Africa        top68               0.164581                  0.047856
+                   Africa        top69               0.162873                  0.045659
+                   Africa        top70               0.161184                  0.043554
+                   Africa        top71               0.159513                  0.041457
+                   Africa        top72               0.157859                  0.039417
+                   Africa        top73               0.156223                  0.037474
+                   Africa        top74               0.154605                  0.035461
+                   Africa        top75               0.153004                  0.033727
+                   Africa        top80               0.145259                  0.024789
+                   Africa        top90               0.131059                  0.011972
+                   Africa       top100               0.118697                  0.000007
+              Middle East        top05               0.275170                  0.232334
+              Middle East        top10               0.247301                  0.207448
+              Middle East        top15               0.231015                  0.190394
+              Middle East        top20               0.219254                  0.177639
+              Middle East        top25               0.209823                  0.167292
+              Middle East        top30               0.202166                  0.160324
+              Middle East        top40               0.189920                  0.146635
+              Middle East        top50               0.179998                  0.133771
+              Middle East        top60               0.170453                  0.107751
+              Middle East        top61               0.169389                  0.103173
+              Middle East        top62               0.168288                  0.098547
+              Middle East        top63               0.167149                  0.094304
+              Middle East        top64               0.165985                  0.090989
+              Middle East        top65               0.164807                  0.088053
+              Middle East        top66               0.163616                  0.083897
+              Middle East        top67               0.162398                  0.080365
+              Middle East        top68               0.161164                  0.076700
+              Middle East        top69               0.159916                  0.073714
+              Middle East        top70               0.158658                  0.070253
+              Middle East        top71               0.157394                  0.067255
+              Middle East        top72               0.156121                  0.064385
+              Middle East        top73               0.154845                  0.061508
+              Middle East        top74               0.153563                  0.058792
+              Middle East        top75               0.152284                  0.056400
+              Middle East        top80               0.145898                  0.043986
+              Middle East        top90               0.133148                  0.019229
+              Middle East       top100               0.120898                  0.000173
+                  Eurasia        top05               0.384211                  0.327365
+                  Eurasia        top10               0.337980                  0.267725
+                  Eurasia        top15               0.309797                  0.241167
+                  Eurasia        top20               0.289983                  0.220850
+                  Eurasia        top25               0.274600                  0.204683
+                  Eurasia        top30               0.261619                  0.189237
+                  Eurasia        top40               0.240015                  0.162085
+                  Eurasia        top50               0.222486                  0.143737
+                  Eurasia        top60               0.207885                  0.123578
+                  Eurasia        top61               0.206477                  0.120245
+                  Eurasia        top62               0.205051                  0.116183
+                  Eurasia        top63               0.203610                  0.112462
+                  Eurasia        top64               0.202157                  0.108711
+                  Eurasia        top65               0.200694                  0.105526
+                  Eurasia        top66               0.199227                  0.102383
+                  Eurasia        top67               0.197759                  0.099272
+                  Eurasia        top68               0.196287                  0.095892
+                  Eurasia        top69               0.194810                  0.092822
+                  Eurasia        top70               0.193332                  0.090031
+                  Eurasia        top71               0.191860                  0.087734
+                  Eurasia        top72               0.190398                  0.085527
+                  Eurasia        top73               0.188946                  0.083250
+                  Eurasia        top74               0.187502                  0.080912
+                  Eurasia        top75               0.186064                  0.078528
+                  Eurasia        top80               0.178920                  0.064493
+                  Eurasia        top90               0.164627                  0.033996
+                  Eurasia       top100               0.149772                  0.000005
+             Asia Pacific        top05               0.321569                  0.281800
+             Asia Pacific        top10               0.290363                  0.240450
+             Asia Pacific        top15               0.269235                  0.215409
+             Asia Pacific        top20               0.253249                  0.196233
+             Asia Pacific        top25               0.240101                  0.178709
+             Asia Pacific        top30               0.228135                  0.157079
+             Asia Pacific        top40               0.204507                  0.113339
+             Asia Pacific        top50               0.182996                  0.081727
+             Asia Pacific        top60               0.163879                  0.055565
+             Asia Pacific        top61               0.162084                  0.053295
+             Asia Pacific        top62               0.160311                  0.051067
+             Asia Pacific        top63               0.158557                  0.048773
+             Asia Pacific        top64               0.156825                  0.046647
+             Asia Pacific        top65               0.155115                  0.044565
+             Asia Pacific        top66               0.153425                  0.042586
+             Asia Pacific        top67               0.151755                  0.040575
+             Asia Pacific        top68               0.150103                  0.038353
+             Asia Pacific        top69               0.148469                  0.036260
+             Asia Pacific        top70               0.146851                  0.034094
+             Asia Pacific        top71               0.145248                  0.032066
+             Asia Pacific        top72               0.143662                  0.030035
+             Asia Pacific        top73               0.142091                  0.027825
+             Asia Pacific        top74               0.140532                  0.025718
+             Asia Pacific        top75               0.138988                  0.023696
+             Asia Pacific        top80               0.131471                  0.014020
+             Asia Pacific        top90               0.117731                  0.003277
+             Asia Pacific       top100               0.106064                  0.000000
+ERA5 wind NetCDF directory: /Users/shannon/workbench/era5_regression_wind_20261220002318/raw
+
+Building fixed siting-weight arrays...
+189 profiles (7 regions x 27 siting envelopes)
+
+========================================================================
+PROCESSING 202501
+========================================================================
+ latitude rows 0:20 -- no selected WEO siting land, skipped
+ latitude rows 20:40
+ latitude rows 40:60
+ latitude rows 60:80
+ latitude rows 80:100
+ latitude rows 100:120
+ latitude rows 120:140
+ latitude rows 140:160
+ latitude rows 160:180
+ latitude rows 180:200
+ latitude rows 200:220
+ latitude rows 220:240
+ latitude rows 240:260
+ latitude rows 260:280
+ latitude rows 280:300
+ latitude rows 300:320
+ latitude rows 320:340
+ latitude rows 340:360
+ latitude rows 360:380
+ latitude rows 380:400
+ latitude rows 400:420
+ latitude rows 420:440
+ latitude rows 440:460
+ latitude rows 460:480
+ latitude rows 480:500
+ latitude rows 500:520
+ latitude rows 520:540
+ latitude rows 540:560
+ latitude rows 560:580
+ latitude rows 580:600
+ latitude rows 600:620 -- no selected WEO siting land, skipped
+ latitude rows 620:640 -- no selected WEO siting land, skipped
+ latitude rows 640:660 -- no selected WEO siting land, skipped
+ latitude rows 660:680 -- no selected WEO siting land, skipped
+ latitude rows 680:700 -- no selected WEO siting land, skipped
+ latitude rows 700:720 -- no selected WEO siting land, skipped
+ latitude rows 720:721 -- no selected WEO siting land, skipped
+/Users/shannon/workbench/era5/bin/reduce_era5_wind_weo_siting_envelopes_2025_fine60_75_chunk20_rawwindfix.py:682: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  month[label] = vals
+CHECKPOINT WROTE: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-onshore-historical-fine/monthly/weo-wind-siting-hourly-202501.csv
+
+HOURLY PROFILE COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-onshore-historical-fine/monthly/weo-wind-siting-hourly-202501.csv
+Reference: /Users/shannon/workbench/era5_Internal/processed_fine_wind_weo_onshore/monthly/weo-wind-siting-hourly-202501.csv
+Hours compared: 744
+Profiles compared: 189
+CF values compared: 140,616
+Exact numerical equality: True
+Byte-identical CSV: True
+Changed values: 0
+Maximum absolute error: 0.000000000000e+00
+Mean absolute error:    0.000000000000e+00
+RMSE:                   0.000000000000e+00
+Acceptance tolerance:   0.000000000000e+00
+Values outside tolerance: 0
+
+Worst five profiles:
+  Asia Pacific__top100                     max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top90                      max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top80                      max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top75                      max=0.000000000000e+00 mean=0.000000000000e+00
+  Asia Pacific__top74                      max=0.000000000000e+00 mean=0.000000000000e+00
+
+COMPARISON: PASS
+
+============================================================================
+ONSHORE-FAST-FINE
+============================================================================
+Production script: reduce_era5_wind_weo_siting_envelopes_2025_newcols_only_fast.py
+Latitude chunk: 80
+Hourly ERA5 latitude chunk: 80 rows
+Loading fractional WEO lookup...
+Loading annual native-cell wind CF field...
+Deriving resource-ranked siting envelopes...
+
+Siting envelope summary:
+               weo_region siting_label  resource_mean_cell_cf  minimum_included_cell_cf
+            North America        top61               0.235135                  0.113713
+            North America        top62               0.233150                  0.110461
+            North America        top63               0.231177                  0.107208
+            North America        top64               0.229215                  0.104048
+            North America        top65               0.227265                  0.100953
+            North America        top66               0.225328                  0.097915
+            North America        top67               0.223401                  0.094767
+            North America        top68               0.221486                  0.091477
+            North America        top69               0.219579                  0.088340
+            North America        top71               0.215796                  0.082302
+            North America        top72               0.213919                  0.079060
+            North America        top73               0.212050                  0.075894
+            North America        top74               0.210189                  0.072832
+            North America        top75               0.208336                  0.069626
+Central and South America        top61               0.104233                  0.019250
+Central and South America        top62               0.102854                  0.018324
+Central and South America        top63               0.101505                  0.017454
+Central and South America        top64               0.100186                  0.016571
+Central and South America        top65               0.098894                  0.015882
+Central and South America        top66               0.097631                  0.015187
+Central and South America        top67               0.096394                  0.014348
+Central and South America        top68               0.095183                  0.013714
+Central and South America        top69               0.093997                  0.012971
+Central and South America        top71               0.091695                  0.011658
+Central and South America        top72               0.090579                  0.011084
+Central and South America        top73               0.089487                  0.010609
+Central and South America        top74               0.088418                  0.010144
+Central and South America        top75               0.087370                  0.009558
+                   Europe        top61               0.178161                  0.092820
+                   Europe        top62               0.176765                  0.090231
+                   Europe        top63               0.175369                  0.087444
+                   Europe        top64               0.173971                  0.084525
+                   Europe        top65               0.172574                  0.081693
+                   Europe        top66               0.171175                  0.078888
+                   Europe        top67               0.169774                  0.075705
+                   Europe        top68               0.168367                  0.072622
+                   Europe        top69               0.166958                  0.069752
+                   Europe        top71               0.164126                  0.063081
+                   Europe        top72               0.162696                  0.059289
+                   Europe        top73               0.161255                  0.055813
+                   Europe        top74               0.159808                  0.052415
+                   Europe        top75               0.158357                  0.049271
+                   Africa        top61               0.177037                  0.064130
+                   Africa        top62               0.175197                  0.061895
+                   Africa        top63               0.173383                  0.059876
+                   Africa        top64               0.171589                  0.057341
+                   Africa        top65               0.169812                  0.054837
+                   Africa        top66               0.168052                  0.052475
+                   Africa        top67               0.166308                  0.049924
+                   Africa        top68               0.164581                  0.047856
+                   Africa        top69               0.162873                  0.045659
+                   Africa        top71               0.159513                  0.041457
+                   Africa        top72               0.157859                  0.039417
+                   Africa        top73               0.156223                  0.037474
+                   Africa        top74               0.154605                  0.035461
+                   Africa        top75               0.153004                  0.033727
+              Middle East        top61               0.169389                  0.103173
+              Middle East        top62               0.168288                  0.098547
+              Middle East        top63               0.167149                  0.094304
+              Middle East        top64               0.165985                  0.090989
+              Middle East        top65               0.164807                  0.088053
+              Middle East        top66               0.163616                  0.083897
+              Middle East        top67               0.162398                  0.080365
+              Middle East        top68               0.161164                  0.076700
+              Middle East        top69               0.159916                  0.073714
+              Middle East        top71               0.157394                  0.067255
+              Middle East        top72               0.156121                  0.064385
+              Middle East        top73               0.154845                  0.061508
+              Middle East        top74               0.153563                  0.058792
+              Middle East        top75               0.152284                  0.056400
+                  Eurasia        top61               0.206477                  0.120245
+                  Eurasia        top62               0.205051                  0.116183
+                  Eurasia        top63               0.203610                  0.112462
+                  Eurasia        top64               0.202157                  0.108711
+                  Eurasia        top65               0.200694                  0.105526
+                  Eurasia        top66               0.199227                  0.102383
+                  Eurasia        top67               0.197759                  0.099272
+                  Eurasia        top68               0.196287                  0.095892
+                  Eurasia        top69               0.194810                  0.092822
+                  Eurasia        top71               0.191860                  0.087734
+                  Eurasia        top72               0.190398                  0.085527
+                  Eurasia        top73               0.188946                  0.083250
+                  Eurasia        top74               0.187502                  0.080912
+                  Eurasia        top75               0.186064                  0.078528
+             Asia Pacific        top61               0.162084                  0.053295
+             Asia Pacific        top62               0.160311                  0.051067
+             Asia Pacific        top63               0.158557                  0.048773
+             Asia Pacific        top64               0.156825                  0.046647
+             Asia Pacific        top65               0.155115                  0.044565
+             Asia Pacific        top66               0.153425                  0.042586
+             Asia Pacific        top67               0.151755                  0.040575
+             Asia Pacific        top68               0.150103                  0.038353
+             Asia Pacific        top69               0.148469                  0.036260
+             Asia Pacific        top71               0.145248                  0.032066
+             Asia Pacific        top72               0.143662                  0.030035
+             Asia Pacific        top73               0.142091                  0.027825
+             Asia Pacific        top74               0.140532                  0.025718
+             Asia Pacific        top75               0.138988                  0.023696
+ERA5 wind NetCDF directory: /Users/shannon/workbench/era5_regression_wind_20261220002318/raw
+
+Building fixed siting-weight arrays...
+98 profiles (7 regions x 14 siting envelopes)
+
+========================================================================
+PROCESSING 202501
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no selected WEO siting land, skipped
+ latitude rows 720:721 -- no selected WEO siting land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-onshore-fast-fine/monthly/weo-wind-siting-hourly-202501.csv
+
+HOURLY PROFILE COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-onshore-fast-fine/monthly/weo-wind-siting-hourly-202501.csv
+Reference: /Users/shannon/workbench/era5_Internal/processed_fine_wind_weo_onshore/monthly/weo-wind-siting-hourly-202501.csv
+Hours compared: 744
+Profiles compared: 98
+CF values compared: 72,912
+Exact numerical equality: False
+Byte-identical CSV: False
+Changed values: 59,411
+Maximum absolute error: 3.499999999823e-07
+Mean absolute error:    2.641814790429e-08
+RMSE:                   3.939800318871e-08
+Acceptance tolerance:   1.000000000000e-06
+Values outside tolerance: 0
+
+Worst five profiles:
+  Eurasia__top61                           max=3.499999999823e-07 mean=1.200000000003e-07
+  Eurasia__top71                           max=2.799999999636e-07 mean=8.086021505362e-08
+  North America__top66                     max=2.599999999742e-07 mean=5.294354838740e-08
+  North America__top63                     max=2.300000000455e-07 mean=6.407258064509e-08
+  North America__top62                     max=2.299999999900e-07 mean=4.970430107466e-08
+
+COMPARISON: PASS
+
+============================================================================
+OFFSHORE-ORIGINAL
+============================================================================
+Production script: reduce_era5_wind_weo_offshore_siting_envelopes_2025.py
+Latitude chunk: 80
+Reconstructing full-precision annual resource
+Accumulated offshore resource: 202501
+Accumulated offshore resource: 202502
+Accumulated offshore resource: 202503
+Accumulated offshore resource: 202504
+Accumulated offshore resource: 202505
+Accumulated offshore resource: 202506
+Accumulated offshore resource: 202507
+Accumulated offshore resource: 202508
+Accumulated offshore resource: 202509
+Accumulated offshore resource: 202510
+Accumulated offshore resource: 202511
+Accumulated offshore resource: 202512
+Weight cube shape: (91, 721, 1440)
+Weight cube RAM: 360.4 MiB
+PASS 2 202501: processing raw ERA5
+  latitude rows 0:80
+  latitude rows 80:160
+  latitude rows 160:240
+  latitude rows 240:320
+  latitude rows 320:400
+  latitude rows 400:480
+  latitude rows 480:560
+  latitude rows 560:640
+  checkpoint wrote /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-offshore-original/monthly/weo-wind-offshore-siting-hourly-202501.csv
+
+HOURLY PROFILE COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-offshore-original/monthly/weo-wind-offshore-siting-hourly-202501.csv
+Reference: /Users/shannon/workbench/era5_Internal/processed_wind_weo_offshore_siting/monthly/weo-wind-offshore-siting-hourly-202501.csv
+Hours compared: 744
+Profiles compared: 91
+CF values compared: 67,704
+Exact numerical equality: True
+Byte-identical CSV: True
+Changed values: 0
+Maximum absolute error: 0.000000000000e+00
+Mean absolute error:    0.000000000000e+00
+RMSE:                   0.000000000000e+00
+Acceptance tolerance:   0.000000000000e+00
+Values outside tolerance: 0
+
+Worst five profiles:
+  North America__top100                    max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top90                     max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top80                     max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top70                     max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top60                     max=0.000000000000e+00 mean=0.000000000000e+00
+
+COMPARISON: PASS
+
+============================================================================
+OFFSHORE-FAST-FINE
+============================================================================
+Production script: reduce_era5_wind_weo_offshore_siting_envelopes_2025_newcols_only_fast.py
+Latitude chunk: 80
+Using historical annual CSV precision
+Weight cube shape: (98, 721, 1440)
+Weight cube RAM: 388.1 MiB
+PASS 2 202501: processing raw ERA5
+  latitude rows 0:80
+  latitude rows 80:160
+  latitude rows 160:240
+  latitude rows 240:320
+  latitude rows 320:400
+  latitude rows 400:480
+  latitude rows 480:560
+  latitude rows 560:640
+  checkpoint wrote /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-offshore-fast-fine/monthly/weo-wind-offshore-siting-hourly-202501.csv
+
+HOURLY PROFILE COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-offshore-fast-fine/monthly/weo-wind-offshore-siting-hourly-202501.csv
+Reference: /Users/shannon/workbench/era5_Internal/processed_fine_wind_weo_offshore/monthly/weo-wind-offshore-siting-hourly-202501.csv
+Hours compared: 744
+Profiles compared: 98
+CF values compared: 72,912
+Exact numerical equality: False
+Byte-identical CSV: False
+Changed values: 58,438
+Maximum absolute error: 8.400000000020e-07
+Mean absolute error:    6.336391814785e-08
+RMSE:                   9.876971835321e-08
+Acceptance tolerance:   0.000000000000e+00
+Values outside tolerance: 58,438
+
+Worst five profiles:
+  North America__top75                     max=8.400000000020e-07 mean=1.488172043018e-07
+  North America__top71                     max=8.400000000020e-07 mean=1.260215053776e-07
+  North America__top69                     max=8.000000000230e-07 mean=1.248924731175e-07
+  North America__top68                     max=7.200000000651e-07 mean=1.500134408587e-07
+  North America__top72                     max=7.199999999541e-07 mean=1.317741935486e-07
+
+COMPARISON: FAIL
+
+============================================================================
+FINAL JANUARY HOURLY WIND REGRESSION
+============================================================================
+onshore-original             PASS  EXACT REPRODUCTION   max_error=0.000000000000e+00
+onshore-historical-fine      PASS  EXACT REPRODUCTION   max_error=0.000000000000e+00
+onshore-fast-fine            PASS  EQUIVALENCE          max_error=3.499999999823e-07
+offshore-original            PASS  EXACT REPRODUCTION   max_error=0.000000000000e+00
+offshore-fast-fine           FAIL  EXACT REPRODUCTION   max_error=8.400000000020e-07
+
+Total CF comparisons: 421,848
+OVERALL RESULT: FAIL
+Production reducers unchanged.
+Historical reference datasets unchanged.
+Only staged local NetCDF inputs used.
+No external archive accessed.

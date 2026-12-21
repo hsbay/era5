@@ -1,0 +1,53 @@
+ERA5 root: /Users/shannon/workbench/era5
+Input validation: complete
+Land cells: 249258
+Fractional WEO geography: matched
+Annual cell accumulation 202501: 744 h
+Annual cell accumulation 202502: 672 h
+Annual cell accumulation 202503: 744 h
+Annual cell accumulation 202504: 720 h
+Annual cell accumulation 202505: 744 h
+Annual cell accumulation 202506: 720 h
+Annual cell accumulation 202507: 744 h
+Annual cell accumulation 202508: 744 h
+Annual cell accumulation 202509: 720 h
+Annual cell accumulation 202510: 744 h
+Annual cell accumulation 202511: 720 h
+Annual cell accumulation 202512: 744 h
+Annual native-cell CF field: complete (8760 hours)
+Siting envelopes: complete (91 profiles)
+Hourly envelopes 202501: complete
+Hourly envelopes 202502: complete
+Hourly envelopes 202503: complete
+Hourly envelopes 202504: complete
+Hourly envelopes 202505: complete
+Hourly envelopes 202506: complete
+Hourly envelopes 202507: complete
+Hourly envelopes 202508: complete
+Hourly envelopes 202509: complete
+Hourly envelopes 202510: complete
+Hourly envelopes 202511: complete
+Hourly envelopes 202512: complete
+Annual hourly envelope reconstruction: complete
+
+WROTE: /Users/shannon/workbench/era5/processed_solar_weo_siting/siting-thresholds-2025.csv
+WROTE: /Users/shannon/workbench/era5/processed_solar_weo_siting/weo-solar-siting-hourly-2025.csv
+WROTE: /Users/shannon/workbench/era5/processed_solar_weo_siting/weo-solar-siting-annual-2025.csv
+WROTE: /Users/shannon/workbench/era5/processed_solar_weo_siting/weo-solar-siting-audit-2025.csv
+WROTE: /Users/shannon/workbench/era5/processed_solar_weo_siting/weo-solar-cell-annual-2025.csv.gz
+WROTE: /Users/shannon/workbench/era5/processed_solar_weo_siting/siting-envelope-weights-2025.npz
+
+Annual solar siting mean CFs
+envelope                     top05    top10    top15    top20    top25    top30    top40    top50    top60    top70    top80    top90   top100
+weo_region                                                                                                                                    
+Africa                    0.267927 0.264972 0.262918 0.261123 0.259500 0.257981 0.254595 0.250493 0.246368 0.242282 0.238370 0.234301 0.229050
+Asia Pacific              0.282476 0.271856 0.264621 0.260048 0.256659 0.253759 0.248612 0.243485 0.237630 0.231824 0.226254 0.220470 0.213863
+Central and South America 0.285870 0.263202 0.250846 0.243218 0.237919 0.233844 0.227295 0.221849 0.217006 0.212593 0.208476 0.204604 0.200034
+Eurasia                   0.232168 0.222796 0.215863 0.209788 0.204211 0.198956 0.189756 0.181929 0.175080 0.169024 0.163574 0.158397 0.153062
+Europe                    0.234151 0.227805 0.221538 0.216177 0.211249 0.206821 0.198884 0.192133 0.185952 0.180443 0.175098 0.169302 0.162833
+Middle East               0.261433 0.259730 0.258610 0.257677 0.256869 0.256173 0.255003 0.253999 0.253033 0.252067 0.250974 0.249681 0.247549
+North America             0.259948 0.256048 0.251113 0.245281 0.239574 0.234291 0.225745 0.218539 0.211485 0.204753 0.197905 0.190811 0.183366
+
+Top100 acceptance check: PASS; worst monthly/region max abs diff = 9.8563568e-07
+Tolerance: 2.5e-05
+Profiles: 91 = 7 regions x 13 envelopes

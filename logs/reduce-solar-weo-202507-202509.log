@@ -1,0 +1,135 @@
+Processing solar months 07..09
+Raw root: /Users/shannon/workbench/era5/raw_solar
+Output:   /Users/shannon/workbench/era5/processed_solar_weo
+Input file structure: complete for requested range
+
+========================================================================
+PROCESSING 202507
+========================================================================
+SSRD files:
+  /Users/shannon/workbench/era5/raw_solar/202506/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025060106_2025061606.nc
+  /Users/shannon/workbench/era5/raw_solar/202506/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025061606_2025070106.nc
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025070106_2025071606.nc
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025071606_2025080106.nc
+FDIR files:
+  /Users/shannon/workbench/era5/raw_solar/202506/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025060106_2025061606.nc
+  /Users/shannon/workbench/era5/raw_solar/202506/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025061606_2025070106.nc
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025070106_2025071606.nc
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025071606_2025080106.nc
+Analysis hours: 744
+First: 2025-07-01 00:00:00+00:00
+Last:  2025-07-31 23:00:00+00:00
+Grid:  721 x 1440
+Radiation chronology: complete
+Latitude rows   0: 80 (  90.00 to   70.25)
+Latitude rows  80:160 (  70.00 to   50.25)
+Latitude rows 160:240 (  50.00 to   30.25)
+Latitude rows 240:320 (  30.00 to   10.25)
+Latitude rows 320:400 (  10.00 to   -9.75)
+Latitude rows 400:480 ( -10.00 to  -29.75)
+Latitude rows 480:560 ( -30.00 to  -49.75)
+Latitude rows 560:640 ( -50.00 to  -69.75)
+Latitude rows 640:720 -- no mapped WEO land, skipped
+Latitude rows 720:721 -- no mapped WEO land, skipped
+
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-hourly-202507.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_solar_weo/monthly/solar-land-cf-u16-202507.npy
+AUDIT WROTE:      /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-audit-202507.csv
+SUMMARY WROTE:    /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-summary-202507.csv
+
+North America                mean=0.20596 min=0.00058 max=0.65009
+Central and South America    mean=0.19085 min=0.00000 max=0.67687
+Europe                       mean=0.20740 min=0.00019 max=0.66174
+Africa                       mean=0.21191 min=0.00000 max=0.70271
+Middle East                  mean=0.24038 min=0.00000 max=0.78686
+Eurasia                      mean=0.19443 min=0.00182 max=0.49963
+Asia Pacific                 mean=0.19013 min=0.00001 max=0.59332
+
+========================================================================
+PROCESSING 202508
+========================================================================
+SSRD files:
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025070106_2025071606.nc
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025071606_2025080106.nc
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025080106_2025081606.nc
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025081606_2025090106.nc
+FDIR files:
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025070106_2025071606.nc
+  /Users/shannon/workbench/era5/raw_solar/202507/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025071606_2025080106.nc
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025080106_2025081606.nc
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025081606_2025090106.nc
+Analysis hours: 744
+First: 2025-08-01 00:00:00+00:00
+Last:  2025-08-31 23:00:00+00:00
+Grid:  721 x 1440
+Radiation chronology: complete
+Latitude rows   0: 80 (  90.00 to   70.25)
+Latitude rows  80:160 (  70.00 to   50.25)
+Latitude rows 160:240 (  50.00 to   30.25)
+Latitude rows 240:320 (  30.00 to   10.25)
+Latitude rows 320:400 (  10.00 to   -9.75)
+Latitude rows 400:480 ( -10.00 to  -29.75)
+Latitude rows 480:560 ( -30.00 to  -49.75)
+Latitude rows 560:640 ( -50.00 to  -69.75)
+Latitude rows 640:720 -- no mapped WEO land, skipped
+Latitude rows 720:721 -- no mapped WEO land, skipped
+
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-hourly-202508.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_solar_weo/monthly/solar-land-cf-u16-202508.npy
+AUDIT WROTE:      /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-audit-202508.csv
+SUMMARY WROTE:    /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-summary-202508.csv
+
+North America                mean=0.20298 min=0.00000 max=0.62982
+Central and South America    mean=0.20671 min=0.00000 max=0.72949
+Europe                       mean=0.20948 min=0.00000 max=0.71446
+Africa                       mean=0.22042 min=0.00000 max=0.73534
+Middle East                  mean=0.24292 min=0.00000 max=0.82792
+Eurasia                      mean=0.19009 min=0.00006 max=0.52615
+Asia Pacific                 mean=0.19922 min=0.00001 max=0.63769
+
+========================================================================
+PROCESSING 202509
+========================================================================
+SSRD files:
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025080106_2025081606.nc
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025081606_2025090106.nc
+  /Users/shannon/workbench/era5/raw_solar/202509/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025090106_2025091606.nc
+  /Users/shannon/workbench/era5/raw_solar/202509/e5.oper.fc.sfc.accumu.128_169_ssrd.ll025sc.2025091606_2025100106.nc
+FDIR files:
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025080106_2025081606.nc
+  /Users/shannon/workbench/era5/raw_solar/202508/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025081606_2025090106.nc
+  /Users/shannon/workbench/era5/raw_solar/202509/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025090106_2025091606.nc
+  /Users/shannon/workbench/era5/raw_solar/202509/e5.oper.fc.sfc.accumu.228_021_fdir.ll025sc.2025091606_2025100106.nc
+Analysis hours: 720
+First: 2025-09-01 00:00:00+00:00
+Last:  2025-09-30 23:00:00+00:00
+Grid:  721 x 1440
+Radiation chronology: complete
+Latitude rows   0: 80 (  90.00 to   70.25)
+Latitude rows  80:160 (  70.00 to   50.25)
+Latitude rows 160:240 (  50.00 to   30.25)
+Latitude rows 240:320 (  30.00 to   10.25)
+Latitude rows 320:400 (  10.00 to   -9.75)
+Latitude rows 400:480 ( -10.00 to  -29.75)
+Latitude rows 480:560 ( -30.00 to  -49.75)
+Latitude rows 560:640 ( -50.00 to  -69.75)
+Latitude rows 640:720 -- no mapped WEO land, skipped
+Latitude rows 720:721 -- no mapped WEO land, skipped
+
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-hourly-202509.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_solar_weo/monthly/solar-land-cf-u16-202509.npy
+AUDIT WROTE:      /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-audit-202509.csv
+SUMMARY WROTE:    /Users/shannon/workbench/era5/processed_solar_weo/monthly/weo-solar-summary-202509.csv
+
+North America                mean=0.18724 min=0.00000 max=0.62663
+Central and South America    mean=0.22309 min=0.00000 max=0.76755
+Europe                       mean=0.18138 min=0.00000 max=0.63708
+Africa                       mean=0.23435 min=0.00000 max=0.77030
+Middle East                  mean=0.25000 min=0.00000 max=0.86132
+Eurasia                      mean=0.16425 min=0.00000 max=0.46637
+Asia Pacific                 mean=0.21216 min=0.00000 max=0.67442
+
+========================================================================
+SOLAR RANGE COMPLETE: 07..09
+========================================================================
+Raw solar files were NOT deleted or moved.

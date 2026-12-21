@@ -1,0 +1,13 @@
+year_month,hours,source,u_file,v_file
+202501,744,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025010100_2025013123.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025010100_2025013123.nc
+202502,672,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025020100_2025022823.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025020100_2025022823.nc
+202503,744,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025030100_2025033123.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025030100_2025033123.nc
+202504,720,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025040100_2025043023.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025040100_2025043023.nc
+202505,744,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025050100_2025053123.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025050100_2025053123.nc
+202506,720,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025060100_2025063023.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025060100_2025063023.nc
+202507,744,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025070100_2025073123.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025070100_2025073123.nc
+202508,744,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025080100_2025083123.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025080100_2025083123.nc
+202509,720,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025090100_2025093023.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025090100_2025093023.nc
+202510,744,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025100100_2025103123.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025100100_2025103123.nc
+202511,720,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025110100_2025113023.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025110100_2025113023.nc
+202512,744,raw,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_246_100u.ll025sc.2025120100_2025123123.nc,/Users/shannon/workbench/era5/raw/wind/e5.oper.an.sfc.228_247_100v.ll025sc.2025120100_2025123123.nc

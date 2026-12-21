@@ -1,0 +1,219 @@
+Building fractional regional weights...
+North America                total weighted cell area=27529.150
+Central and South America    total weighted cell area=23823.924
+Europe                       total weighted cell area=8775.560
+Africa                       total weighted cell area=38803.664
+Middle East                  total weighted cell area=6648.003
+Eurasia                      total weighted cell area=27222.336
+Asia Pacific                 total weighted cell area=38278.383
+
+========================================================================
+PROCESSING 202501
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202501.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202501.npz
+
+========================================================================
+PROCESSING 202502
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202502.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202502.npz
+
+========================================================================
+PROCESSING 202503
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202503.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202503.npz
+
+========================================================================
+PROCESSING 202504
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202504.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202504.npz
+
+========================================================================
+PROCESSING 202505
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202505.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202505.npz
+
+========================================================================
+PROCESSING 202506
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202506.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202506.npz
+
+========================================================================
+PROCESSING 202507
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202507.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202507.npz
+
+========================================================================
+PROCESSING 202508
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202508.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202508.npz
+
+========================================================================
+PROCESSING 202509
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202509.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202509.npz
+
+========================================================================
+PROCESSING 202510
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202510.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202510.npz
+
+========================================================================
+PROCESSING 202511
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202511.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202511.npz
+
+========================================================================
+PROCESSING 202512
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-hourly-202512.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5/processed_wind_weo/monthly/weo-wind-cell-accum-202512.npz
+
+========================================================================
+WIND REDUCTION COMPLETE
+========================================================================
+Hourly: /Users/shannon/workbench/era5/processed_wind_weo/weo-wind-hourly-2025.csv
+Annual: /Users/shannon/workbench/era5/processed_wind_weo/weo-wind-annual-2025.csv
+Cell annual: /Users/shannon/workbench/era5/processed_wind_weo/weo-wind-cell-annual-2025.csv.gz
+Audit: /Users/shannon/workbench/era5/processed_wind_weo/weo-wind-reduction-audit-2025.csv
+
+               weo_region  mean_cf  min_hourly_cf  p01_hourly_cf  p05_hourly_cf  p10_hourly_cf  p50_hourly_cf  p90_hourly_cf  p95_hourly_cf  p99_hourly_cf  max_hourly_cf  hours_below_005  hours_below_010  hours_below_015  longest_run_below_010_hours
+            North America 0.164028       0.034018       0.060989       0.081006       0.093878       0.161831       0.236936       0.258349       0.304359       0.351779               27             1145             3798                          117
+Central and South America 0.066578       0.014702       0.021566       0.030455       0.035830       0.062328       0.103691       0.120332       0.147878       0.181358             2643             7754             8686                         1587
+                   Europe 0.124319       0.021404       0.038168       0.053688       0.063177       0.114668       0.199833       0.231912       0.289657       0.354858              311             3351             6393                          419
+                   Africa 0.118697       0.030651       0.043408       0.059665       0.069890       0.117098       0.168635       0.184021       0.210695       0.239911              203             2994             6854                           73
+              Middle East 0.120898       0.011316       0.024606       0.038800       0.049833       0.113652       0.202480       0.224192       0.257073       0.317486              888             3678             5994                          471
+                  Eurasia 0.149772       0.045437       0.061231       0.076160       0.088460       0.145243       0.215039       0.241893       0.280679       0.332528               10             1472             4709                          194
+             Asia Pacific 0.106064       0.032494       0.053180       0.064121       0.072024       0.104331       0.141376       0.153699       0.181261       0.243833               49             3811             8231                          112
+
+RAW WIND FILES WERE NOT DELETED.

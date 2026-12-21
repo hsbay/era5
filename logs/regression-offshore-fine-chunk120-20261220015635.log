@@ -1,0 +1,52 @@
+
+============================================================================
+OFFSHORE-FAST-FINE
+============================================================================
+Production script: reduce_era5_wind_weo_offshore_siting_envelopes_2025_newcols_only_fast.py
+Latitude chunk: 120
+Using historical annual CSV precision
+Weight cube shape: (98, 721, 1440)
+Weight cube RAM: 388.1 MiB
+PASS 2 202501: processing raw ERA5
+  latitude rows 0:120
+  latitude rows 120:240
+  latitude rows 240:360
+  latitude rows 360:480
+  latitude rows 480:600
+  checkpoint wrote /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-offshore-fast-fine-chunk120/monthly/weo-wind-offshore-siting-hourly-202501.csv
+
+HOURLY PROFILE COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/hourly-regression-offshore-fast-fine-chunk120/monthly/weo-wind-offshore-siting-hourly-202501.csv
+Reference: /Users/shannon/workbench/era5_Internal/processed_fine_wind_weo_offshore/monthly/weo-wind-offshore-siting-hourly-202501.csv
+Hours compared: 744
+Profiles compared: 98
+CF values compared: 72,912
+Exact numerical equality: True
+Byte-identical CSV: True
+Changed values: 0
+Maximum absolute error: 0.000000000000e+00
+Mean absolute error:    0.000000000000e+00
+RMSE:                   0.000000000000e+00
+Acceptance tolerance:   0.000000000000e+00
+Values outside tolerance: 0
+
+Worst five profiles:
+  North America__top75                     max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top74                     max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top73                     max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top72                     max=0.000000000000e+00 mean=0.000000000000e+00
+  North America__top71                     max=0.000000000000e+00 mean=0.000000000000e+00
+
+COMPARISON: PASS
+
+============================================================================
+FINAL JANUARY HOURLY WIND REGRESSION
+============================================================================
+offshore-fast-fine           PASS  EXACT REPRODUCTION   max_error=0.000000000000e+00
+
+Total CF comparisons: 72,912
+OVERALL RESULT: PASS
+Production reducers unchanged.
+Historical reference datasets unchanged.
+Only staged local NetCDF inputs used.
+No external archive accessed.

@@ -1,0 +1,99 @@
+========================================================================
+SOLAR ENVELOPE WEIGHT RECONSTRUCTION AUDIT
+========================================================================
+Historical inputs: /Users/shannon/workbench/era5_Internal
+Production builders: /Users/shannon/workbench/era5/bin
+
+Land cells: 249258
+Monthly arrays: 12
+Geographic lookup: /Users/shannon/workbench/era5/config/era5-grid-weo-region-025-fractional.csv.gz
+
+Reconstructing annual native-cell CF:
+Annual cell accumulation 202501: 744 h
+Annual cell accumulation 202502: 672 h
+Annual cell accumulation 202503: 744 h
+Annual cell accumulation 202504: 720 h
+Annual cell accumulation 202505: 744 h
+Annual cell accumulation 202506: 720 h
+Annual cell accumulation 202507: 744 h
+Annual cell accumulation 202508: 744 h
+Annual cell accumulation 202509: 720 h
+Annual cell accumulation 202510: 744 h
+Annual cell accumulation 202511: 720 h
+Annual cell accumulation 202512: 744 h
+
+Annual native-cell CF comparison:
+Cells compared: 249258
+Hours accumulated: 8760
+Maximum absolute error: 4.999997638144e-11
+Mean absolute error:    2.495970572712e-11
+Tolerance:              1.000000000000e-10
+ANNUAL CELL CF: PASS
+
+Reconstructing fractional geographic weights:
+North America                cells= 51,630 area_weight=27529.1506100006
+Central and South America    cells= 26,904 area_weight=23823.9234026588
+Europe                       cells= 16,426 area_weight=8775.5613958066
+Africa                       cells= 41,790 area_weight=38803.6703734855
+Middle East                  cells=  7,933 area_weight=6648.0035808242
+Eurasia                      cells= 57,240 area_weight=27222.3397546456
+Asia Pacific                 cells= 48,562 area_weight=38278.3874498534
+
+========================================================================
+ORIGINAL SOLAR ENVELOPES
+========================================================================
+Profiles reconstructed: 91
+Matrix shape: (91, 249258)
+Weights compared: 22,682,478
+Exact element equality: True
+Changed weight entries: 0
+Selected-cell membership changes: 0
+Entries outside tolerance: 0
+Maximum absolute error: 0.000000000000e+00
+Mean absolute error:    0.000000000000e+00
+Maximum normalization error: 9.531504474580e-09
+Maximum selected-area closure error: 4.662936703426e-14
+
+Worst five profiles:
+NA_top05             error=0.000000000000e+00 changed=0 membership=0
+NA_top10             error=0.000000000000e+00 changed=0 membership=0
+NA_top15             error=0.000000000000e+00 changed=0 membership=0
+NA_top20             error=0.000000000000e+00 changed=0 membership=0
+NA_top25             error=0.000000000000e+00 changed=0 membership=0
+
+WEIGHT RECONSTRUCTION: PASS
+
+========================================================================
+FINE SOLAR ENVELOPES: FULL-PRECISION ANNUAL CF
+========================================================================
+Profiles reconstructed: 98
+Matrix shape: (98, 249258)
+Weights compared: 24,427,284
+Exact element equality: True
+Changed weight entries: 0
+Selected-cell membership changes: 0
+Entries outside tolerance: 0
+Maximum absolute error: 0.000000000000e+00
+Mean absolute error:    0.000000000000e+00
+Maximum normalization error: 6.436265631571e-09
+Maximum selected-area closure error: 3.985700658404e-14
+
+Worst five profiles:
+NA_top61             error=0.000000000000e+00 changed=0 membership=0
+NA_top62             error=0.000000000000e+00 changed=0 membership=0
+NA_top63             error=0.000000000000e+00 changed=0 membership=0
+NA_top64             error=0.000000000000e+00 changed=0 membership=0
+NA_top65             error=0.000000000000e+00 changed=0 membership=0
+
+WEIGHT RECONSTRUCTION: PASS
+
+========================================================================
+FINAL SOLAR ENVELOPE AUDIT
+========================================================================
+Annual cell CF: PASS
+Original envelope weights: PASS
+Fine envelope weights: PASS
+OVERALL RESULT: PASS
+No scientific datasets written or modified.
+No raw NetCDF files accessed.
+No hourly profiles regenerated.

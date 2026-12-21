@@ -1,0 +1,73 @@
+
+========================================================================
+JANUARY ONSHORE RAW WIND REGRESSION
+========================================================================
+Building fractional regional weights...
+North America                total weighted cell area=27529.150
+Central and South America    total weighted cell area=23823.924
+Europe                       total weighted cell area=8775.560
+Africa                       total weighted cell area=38803.664
+Middle East                  total weighted cell area=6648.003
+Eurasia                      total weighted cell area=27222.336
+Asia Pacific                 total weighted cell area=38278.383
+
+========================================================================
+PROCESSING 202501
+========================================================================
+ latitude rows 0:80
+ latitude rows 80:160
+ latitude rows 160:240
+ latitude rows 240:320
+ latitude rows 320:400
+ latitude rows 400:480
+ latitude rows 480:560
+ latitude rows 560:640
+ latitude rows 640:720 -- no mapped WEO land, skipped
+ latitude rows 720:721 -- no mapped WEO land, skipped
+CHECKPOINT WROTE: /Users/shannon/workbench/era5_regression_wind_20261220002318/processed_wind_weo/monthly/weo-wind-hourly-202501.csv
+CHECKPOINT WROTE: /Users/shannon/workbench/era5_regression_wind_20261220002318/processed_wind_weo/monthly/weo-wind-cell-accum-202501.npz
+
+CHECKPOINT COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/processed_wind_weo/monthly/weo-wind-cell-accum-202501.npz
+Reference: /Users/shannon/workbench/era5_Internal/processed_wind_weo/monthly/weo-wind-cell-accum-202501.npz
+cell_sum             shape=(721, 1440)        dtype=float64    EXACT
+cell_count           shape=(721, 1440)        dtype=uint16     EXACT
+cell_min             shape=(721, 1440)        dtype=float32    EXACT
+cell_max             shape=(721, 1440)        dtype=float32    EXACT
+CHECKPOINT: PASS
+
+Regional hourly CSV: BYTE-IDENTICAL
+
+========================================================================
+JANUARY OFFSHORE RAW WIND REGRESSION
+========================================================================
+PASS 1 202501: processing raw ERA5
+  latitude rows 0:80
+  latitude rows 80:160
+  latitude rows 160:240
+  latitude rows 240:320
+  latitude rows 320:400
+  latitude rows 400:480
+  latitude rows 480:560
+  latitude rows 560:640
+  checkpoint wrote /Users/shannon/workbench/era5_regression_wind_20261220002318/processed_wind_weo_offshore_siting/cell_checkpoints/offshore-cell-resource-202501.npz
+
+CHECKPOINT COMPARISON
+Generated: /Users/shannon/workbench/era5_regression_wind_20261220002318/processed_wind_weo_offshore_siting/cell_checkpoints/offshore-cell-resource-202501.npz
+Reference: /Users/shannon/workbench/era5_Internal/processed_wind_weo_offshore_siting/cell_checkpoints/offshore-cell-resource-202501.npz
+speed_sum            shape=(721, 1440)        dtype=float64    EXACT
+cf_sum               shape=(721, 1440)        dtype=float64    EXACT
+count                shape=(721, 1440)        dtype=uint16     EXACT
+year_month           shape=()                 dtype=<U6        EXACT
+CHECKPOINT: PASS
+
+========================================================================
+JANUARY RAW WIND REGRESSION RESULTS
+========================================================================
+Onshore              PASS
+Offshore             PASS
+OVERALL RESULT: PASS
+Production reducers unchanged.
+Historical reference files unchanged.
+Only staged local NetCDF inputs used.
+No external archive accessed.

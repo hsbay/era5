@@ -1,0 +1,6 @@
+# Optional geographic lookup reconstruction
+-r requirements.txt
+scipy==1.17.1
+geopandas==1.2.0
+shapely==2.2.0
+requests==2.34.2
